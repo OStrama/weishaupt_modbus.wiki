@@ -1,1 +1,1 @@
-Welcome to the weishaupt_modbus wiki!
+* [Enable Webif](https://github.com/OStrama/weishaupt_modbus/wiki/Enable-Webif)
