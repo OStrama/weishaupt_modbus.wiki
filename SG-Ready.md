@@ -1,0 +1,1 @@
+SG Ready inputs are NOT writeable!
