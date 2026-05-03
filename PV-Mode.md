@@ -3,7 +3,7 @@
 Weishaupt introduced a PV mode in the newer firmware versions (?V5.3? can anyone confirm?).
 
 ## What does this PV-Mode? ##
-* It enables SGR increased operation thus using increased temperatures for warm water production (you can set the increase via modbus) and for building heating (can someone confirm? where to set this??).
+* It enables SGR "like" increased operation.... (As it can have different priority settings then SGR) thus using increased temperatures for warm water production (you can set the increase via modbus) and for building heating (can someone confirm? where to set this??).
 * It tries to limit the electrical consumption of the heatpump to the Power available.
 
 ***
@@ -15,7 +15,8 @@ Weishaupt introduced a PV mode in the newer firmware versions (?V5.3? can anyone
 * Select energy management
 * Select PV-Optimization
 * Set interface to ModbusTCP
-* You can also set a electrical base load  
+* You have to directly set the priority it in the Heat pump Manager under "Energymanagement" -> " PV Optimization"
+* That the base load can also be set there (with 1kW as default value)
 
 ## Usage: ## 
 
@@ -28,3 +29,5 @@ With using the PV-Mode you can use PV-Power (0.07€ for me) to produce warm wat
 
 ## Further usage ##
 Some users use the PV-Mode to fine tune the heatpump operation. They are welcome to describe it here.
+
+Sackleinen: I use it to limit the initial power spike at the start of the compressor, so it levels out more evenly
