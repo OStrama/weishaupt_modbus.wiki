@@ -27,6 +27,8 @@ Weishaupt introduced a PV mode in the newer firmware versions (?V5.3? can anyone
 ## Why should i do that? ##
 With using the PV-Mode you can use PV-Power (0.07€ for me) to produce warm water. As this is at least 3 times cheaper than power from the net you can increase your warm water temperature (SGR increased operation). The goal should be to set every production in phases with PV excess. Of course this only makes sense when you can use your PV Production for your heatpump (you have no extra electricity meter for your heatpump or an advanced measuring concept like a electricity meter cascade.
 
+## [Weishaupt Doku](https://www.weishaupt.de/uploads/tx_weishaupt_documents/documents/83807301.pdf) (Page19) ##
+
 ## Further usage ##
 Some users use the PV-Mode to fine tune the heatpump operation. They are welcome to describe it here.
 
