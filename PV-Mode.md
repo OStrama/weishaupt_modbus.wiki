@@ -3,7 +3,7 @@
 Weishaupt introduced a PV mode in the newer firmware versions (?V5.3? can anyone confirm?).
 
 ## What does this PV-Mode? ##
-* It enables SGR "like" increased operation.... (As it can have different priority settings then SGR) thus using increased temperatures for warm water production (you can set the increase via modbus) and for building heating (can someone confirm? where to set this??).
+* It enables SGR "like" increased operation.... (As it can have different priority settings then SGR) thus using increased temperatures for warm water production (you can set the increase via modbus) and for building heating (where to set this??).
 * It tries to limit the electrical consumption of the heatpump to the Power available.
 
 ***
