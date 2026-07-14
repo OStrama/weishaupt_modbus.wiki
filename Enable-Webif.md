@@ -1,9 +1,12 @@
 **The WebInterface is EXPERIMENTAL and unstable. When completely failing it can effect the heatpump controller.**
 **Use careful and and not unattended.**
 
-You have to enable it at the heatpump in OEM mode.
-Go to Fachmann. When prompted for an code enter 21. Be carefull, this allowes you to change values you are not supposed to do.
-In the options there you can enable json.
+In order to activate the Webintgerface on your heatpump:
+* Walk to your heatpump
+* Login as "fachman" with the password 21. The display will a small text OEM on the top.
+* Go to Einstellungen->Webserver and set that to "Ein"
+* You can now reach you heatpump's local webserver via its network address.
+* On first login, you can create a user + password.
 
 You have to enable the Webinterface: 
 
