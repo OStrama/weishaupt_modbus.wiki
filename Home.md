@@ -1,4 +1,5 @@
 * [Enable Webif](https://github.com/OStrama/weishaupt_modbus/wiki/Enable-Webif)
 * [Power Map](https://github.com/OStrama/weishaupt_modbus/wiki/Power-Map)
 * [PV-Mode](https://github.com/OStrama/weishaupt_modbus/wiki/PV-Mode)
+* [Modbus Register](https://github.com/OStrama/weishaupt_modbus/wiki/Modbus-Registers-and-Information)
 * [SGR](https://github.com/OStrama/weishaupt_modbus/wiki/SG-Ready)
